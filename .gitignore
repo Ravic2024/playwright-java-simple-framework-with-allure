@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+test-output/
+screenshots/
+videos/
+traces/
+
+allure-results/
+allure-report/
