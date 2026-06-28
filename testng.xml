@@ -26,4 +26,9 @@
             <class name="tests.JavaScriptsAlertsTest"/>
         </classes>
     </test>
+    <test name="WebTable Search Sort Test">
+        <classes>
+            <class name="tests.TableSortSearchTest"/>
+        </classes>
+    </test>
 </suite>

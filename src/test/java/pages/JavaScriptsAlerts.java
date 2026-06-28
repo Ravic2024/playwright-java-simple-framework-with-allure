@@ -69,7 +69,7 @@ public class JavaScriptsAlerts {
 
             dialog.accept();
         });
-
+        alertButton.waitFor();
         alertButton.click();
 
         System.out.println("Dialog fired: " + dialogFired.get());
@@ -95,7 +95,7 @@ public class JavaScriptsAlerts {
 
             dialog.accept();
         });
-
+        confirmButton.waitFor();
         confirmButton.click();
 
         System.out.println("Dialog fired: " + dialogFired.get());
@@ -121,7 +121,7 @@ public class JavaScriptsAlerts {
 
             dialog.accept(inputText);
         });
-
+        promptButton.waitFor();
         promptButton.click();
 
         System.out.println("Dialog fired: " + dialogFired.get());
