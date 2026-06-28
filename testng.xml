@@ -11,4 +11,19 @@
             <class name="tests.LoginTest"/>
         </classes>
     </test>
+    <test name="Simple BuiltIn Locators Test">
+        <classes>
+            <class name="tests.SimpleBuiltInLocatorTest"/>
+        </classes>
+    </test>
+    <test name="Complex Objects Test">
+        <classes>
+            <class name="tests.ComplexObjectsHandlingTest"/>
+        </classes>
+    </test>
+    <test name="JavaScript Alert Test">
+        <classes>
+            <class name="tests.JavaScriptsAlertsTest"/>
+        </classes>
+    </test>
 </suite>

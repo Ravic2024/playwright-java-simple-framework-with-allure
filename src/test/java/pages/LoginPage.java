@@ -4,45 +4,31 @@ import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.options.AriaRole;
 import io.qameta.allure.Step;
+import utils.ConfigReader;
 
 public class LoginPage {
 
     private final Page page;
-    private final Locator loginButton;
+    private final Locator headerName;
 
     public LoginPage(Page page) {
         this.page = page;
-        this.loginButton = page.getByRole(
-                AriaRole.BUTTON,
-                new Page.GetByRoleOptions().setName("Login"));
+        this.headerName = page.getByText("Selenium Playground");
     }
 
     @Step("Open application URL: {url}")
-    public void open(String url) {
-        page.navigate(url);
+    public void open(String app) {
+        page.navigate(ConfigReader.get(app));
     }
 
-    @Step("Verify that the Login button is visible")
-    public boolean isLoginButtonVisible() {
-        return loginButton.isVisible();
+
+    @Step("Verify that the header name is visible")
+    public boolean isHeaderNameVisible() {
+        return headerName.isVisible();
     }
 
     @Step("Read the page title")
     public String getPageTitle() {
         return page.title();
     }
-
-    /*
-     * Add @Step to future page actions so Allure clearly shows:
-     * - which button was clicked
-     * - which value was entered
-     * - which dropdown option was selected
-     *
-     * Example:
-     *
-     * @Step("Select country: {country}")
-     * public void selectCountry(String country) {
-     *     countryDropdown.selectOption(new SelectOption().setLabel(country));
-     * }
-     */
 }

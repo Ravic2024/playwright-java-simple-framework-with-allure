@@ -19,10 +19,10 @@
 
         <playwright.version>1.60.0</playwright.version>
         <testng.version>7.11.0</testng.version>
-        <allure.version>2.29.1</allure.version>
+        <allure.version>2.35.2</allure.version>
 
         <!-- Java 25-compatible AspectJ -->
-        <aspectj.version>1.9.25</aspectj.version>
+        <aspectj.version>1.9.25.1</aspectj.version>
 
         <!-- All Allure result JSON files and attachments -->
         <allure.results.directory>
@@ -104,7 +104,7 @@
             <plugin>
                 <groupId>io.qameta.allure</groupId>
                 <artifactId>allure-maven</artifactId>
-                <version>2.15.2</version>
+                <version>3.0.2</version>
 
                 <configuration>
                     <reportVersion>${allure.version}</reportVersion>
